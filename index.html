@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wallet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+ <div class="wrapper">
+<section class="balance">
+    <h1>Total Balance</h1>
+    <h2 id="balance">₦0.00</h2>
+<p id="account-number" class="acc">ACC • 0012 3456 78</p>
+</section>
+<div class="btn">
+<button onclick="addMoney()"> Add money</button>
+<button onclick="sendMoney()"> Send money</button>
+</div>
+<section class="recent-txn">
+    <p>Recent transactions</p>
+    <div id="tix-list"></div>
+</section>
+
+
+ </div>
+<div class="modal" id="modal">
+    <h3 id="modal-title">Add Money</h3>
+    <input type="text" id="desc" placeholder="Description" />
+    <input type="number" id="amount" placeholder="Amount" />
+    <button onclick="confirm()" class="modal-btn" id=" btn1">Confirm</button>
+    <button onclick="closeModal()" class="modal-btn">Cancel</button>
+</div>
+
+<script src="./wallet.js"></script>
+</body>
+</html>

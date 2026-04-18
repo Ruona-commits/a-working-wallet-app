@@ -1,0 +1,107 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f0f4f8;;
+}
+
+.wrapper{
+   width: 400px;
+}
+.balance{
+    Background: #185FA5;
+    border-radius: 16px;
+    padding: 2rem;
+    color: white;
+    text-align: center;
+}
+h1{
+    font-size: 13px;
+}
+h2{
+    font-size: 36px;
+}
+.acc{
+    font-size: 12px;
+    opacity: 0.7;
+}
+.balance:hover{
+background-color: #0C447C;
+cursor: pointer;
+}
+
+.btn{
+display: flex;
+gap: 10px;
+margin-top: 1rem;
+}
+button{
+    padding: 12px;
+border-radius: 8px;
+width: 100%;
+cursor: pointer;
+background:black;
+color: white;
+border: none;
+}
+
+.recent-txn{
+background: white;
+border-radius: 16px;
+padding: 1.25rem;
+margin-top: 1rem;
+cursor: pointer;
+box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    z-index: 999;
+    width: 320px;
+    box-shadow: 0px 8px 24px rgba(0,0,0,0.2);
+}
+
+.modal h3 {
+    color: #185FA5;
+    margin-bottom: 1rem;
+    font-size: 18px;
+}
+
+.modal input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.modal-btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    margin-right: 8px;
+    margin-top: 10px;
+}
+
+.confirm-btn {
+    background: #185FA5;
+    color: white;
+}
